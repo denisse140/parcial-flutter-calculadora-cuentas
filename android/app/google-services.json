@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "25742970329",
+    "project_id": "parcial-calculadora-cuentas",
+    "storage_bucket": "parcial-calculadora-cuentas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:25742970329:android:362e362f36f85597f8ddc8",
+        "android_client_info": {
+          "package_name": "com.example.parcial_flutter_gabriela"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHbADOqQSmr88PoGgMNjm3LQFRrnyWc9E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
